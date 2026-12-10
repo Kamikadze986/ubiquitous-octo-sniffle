@@ -31,7 +31,7 @@
     ]
   },
   "lightsPromo": {
-    "show": true,
+    "show": false,
     "url": "https://6261859.redirect.appmetrica.yandex.com?appmetrica_tracking_id=246308892894606098&referrer=reattribution%3D1"
   }
 }
