@@ -1,0 +1,10 @@
+{
+  "ads": {
+    "banner": true,
+    "interstitial": {
+      "courseStages": 5,
+      "bankQuestions": 20,
+      "exams": 2
+    }
+  }
+}
