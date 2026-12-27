@@ -22,8 +22,8 @@
     ]
   },
   "ads": {
-    "adsCount": 2,
-    "adsTimeOut": 3600000,
+    "adsCount": 10,
+    "adsTimeOut": 600000,
     "switchChannelCount": 2
   },
   "rustor": {
